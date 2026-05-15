@@ -1,0 +1,90 @@
+{
+  "sourceRoot": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม",
+  "outputRoot": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna_ruffle",
+  "swfFiles": [
+    {
+      "slug": "00-introdhamlanna",
+      "sourceSwf": "00 introdhamlanna.swf",
+      "safeSwf": "00-introdhamlanna.swf",
+      "thaiTitle": "บทนำอักษรธรรมล้านนา",
+      "englishTitle": "Introduction to Lanna Dhamma Script",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\00 introdhamlanna.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 145024,
+      "modifiedTime": "2012-09-26T05:09:36"
+    },
+    {
+      "slug": "01-lannaalphabet",
+      "sourceSwf": "01 lannaalphabet.swf",
+      "safeSwf": "01-lannaalphabet.swf",
+      "thaiTitle": "พยัญชนะล้านนา",
+      "englishTitle": "Lanna Alphabet",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\01 lannaalphabet.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 1881825,
+      "modifiedTime": "2012-09-26T05:09:16"
+    },
+    {
+      "slug": "02-lannasakod",
+      "sourceSwf": "02 lannasakod.swf",
+      "safeSwf": "02-lannasakod.swf",
+      "thaiTitle": "ตัวสะกดล้านนา",
+      "englishTitle": "Lanna Final Consonants",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\02 lannasakod.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 673591,
+      "modifiedTime": "2012-09-26T05:10:36"
+    },
+    {
+      "slug": "03-lannasara",
+      "sourceSwf": "03 lannasara.swf",
+      "safeSwf": "03-lannasara.swf",
+      "thaiTitle": "สระล้านนา",
+      "englishTitle": "Lanna Vowels",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\03 lannasara.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 1252048,
+      "modifiedTime": "2012-09-26T05:13:14"
+    },
+    {
+      "slug": "04-lannasign",
+      "sourceSwf": "04 lannasign.swf",
+      "safeSwf": "04-lannasign.swf",
+      "thaiTitle": "เครื่องหมายล้านนา",
+      "englishTitle": "Lanna Signs",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\04 lannasign.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 408972,
+      "modifiedTime": "2012-09-26T05:14:16"
+    },
+    {
+      "slug": "05-lannanumeric",
+      "sourceSwf": "05 lannanumeric.swf",
+      "safeSwf": "05-lannanumeric.swf",
+      "thaiTitle": "ตัวเลขล้านนา",
+      "englishTitle": "Lanna Numerals",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\05 lannanumeric.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 634501,
+      "modifiedTime": "2012-09-26T05:16:18"
+    },
+    {
+      "slug": "06-thanks",
+      "sourceSwf": "06 thanks.swf",
+      "safeSwf": "06-thanks.swf",
+      "thaiTitle": "ขอบคุณ",
+      "englishTitle": "Thanks",
+      "sourcePath": "C:\\dhammamahasati-migration\\07_tools\\LANNA\\80dhamlanna\\Webflash\\อักษรธรรม\\06 thanks.swf",
+      "exists": true,
+      "warnings": [],
+      "sizeBytes": 130893,
+      "modifiedTime": "2012-09-26T05:17:32"
+    }
+  ]
+}

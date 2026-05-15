@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "00-introdhamlanna",
+    "sourceSwf": "00 introdhamlanna.swf",
+    "safeSwf": "00-introdhamlanna.swf",
+    "thaiTitle": "บทนำอักษรธรรมล้านนา",
+    "englishTitle": "Introduction to Lanna Dhamma Script",
+    "summary": "บทนำสู่คุณค่าและภูมิปัญญาของอักษรธรรมล้านนา"
+  },
+  {
+    "slug": "01-lannaalphabet",
+    "sourceSwf": "01 lannaalphabet.swf",
+    "safeSwf": "01-lannaalphabet.swf",
+    "thaiTitle": "พยัญชนะล้านนา",
+    "englishTitle": "Lanna Alphabet",
+    "summary": "เรียนรู้พยัญชนะพื้นฐานของอักษรธรรมล้านนา"
+  },
+  {
+    "slug": "02-lannasakod",
+    "sourceSwf": "02 lannasakod.swf",
+    "safeSwf": "02-lannasakod.swf",
+    "thaiTitle": "ตัวสะกดล้านนา",
+    "englishTitle": "Lanna Final Consonants",
+    "summary": "ศึกษารูปแบบตัวสะกดและการประกอบคำ"
+  },
+  {
+    "slug": "03-lannasara",
+    "sourceSwf": "03 lannasara.swf",
+    "safeSwf": "03-lannasara.swf",
+    "thaiTitle": "สระล้านนา",
+    "englishTitle": "Lanna Vowels",
+    "summary": "เรียนรู้สระและการประสมเสียงในอักษรธรรมล้านนา"
+  },
+  {
+    "slug": "04-lannasign",
+    "sourceSwf": "04 lannasign.swf",
+    "safeSwf": "04-lannasign.swf",
+    "thaiTitle": "เครื่องหมายล้านนา",
+    "englishTitle": "Lanna Signs",
+    "summary": "ทำความรู้จักเครื่องหมายประกอบการเขียนและการอ่าน"
+  },
+  {
+    "slug": "05-lannanumeric",
+    "sourceSwf": "05 lannanumeric.swf",
+    "safeSwf": "05-lannanumeric.swf",
+    "thaiTitle": "ตัวเลขล้านนา",
+    "englishTitle": "Lanna Numerals",
+    "summary": "เรียนรู้ตัวเลขล้านนาและการใช้งาน"
+  },
+  {
+    "slug": "06-thanks",
+    "sourceSwf": "06 thanks.swf",
+    "safeSwf": "06-thanks.swf",
+    "thaiTitle": "ขอบคุณ",
+    "englishTitle": "Thanks",
+    "summary": "หน้าปิดท้ายบทเรียนและคำขอบคุณ"
+  }
+]
